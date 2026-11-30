@@ -18,3 +18,4 @@
 | 27.11. | 54 | 99 | +19 | +5 | 26 % |
 | 28.11. | 54 | 106 | +7 | 0 | gesamt seit Änderung: 5 / 27 = 19 % |
 | 29.11. | 55 | 111 | +5 | +1 | gesamt seit Änderung: 6 / 32 = 19 % |
+| 30.11. | 54 | 115 | +4 | −1 | kein neues Reel am 29.11.; gesamt seit Änderung: +5 netto / 36 = 14 % |
