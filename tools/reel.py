@@ -985,7 +985,7 @@ def main():
                 flat = np.array(fzm[0].get("color", (42, 33, 29)), np.float32)
                 base = base * (1 - q) + flat * q
                 base = base * (1 - ring * q) + 255 * ring * q
-            img = base * (1 - al) + fg * al
+            img = fg.copy() if edl.get("real_bg") else base * (1 - al) + fg * al
             if hook_start - 0.01 <= t < hook_end + 0.25 and hook_front is not None:
                 img = img * (1 - hook_front[1]) + hook_front[0][..., :3] * hook_front[1]
             img = moments.post(img, fg_full, t)
