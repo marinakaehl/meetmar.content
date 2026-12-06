@@ -14,7 +14,7 @@ Kombiniert mit: BRAND.md (ehrlich · klar · warm), KURS-PERSONAL-BRAND.md (3 S�
 | Inhalte vorproduzieren (Tag 2–5) | **2 Drehblöcke pro Woche à 45 Min.** statt jeden Tag drehen |
 | 50 Min. am Tag: 35 posten + 15 interagieren | **35 Min. posten/Stories + 15 Min. Interaktion.** Nicht mehr. |
 | „Talking Head“ reicht | **Ja.** Ein Take, echter Raum, Text oben, Untertitel. Kein aufwendiger Schnitt. |
-| Belohnung festlegen | **Tag 1:** Was gönnst du dir bei 1.000? (Bei Erfolg auch für kleinere Ziele: 100, 250, 500.) |
+| Belohnung festlegen | ✅ **Bei 250:** Sitzung beim Chiropraktiker · **Bei 1.000:** neues OACE-Outfit |
 
 **Warum das trotz deiner Content-Müdigkeit klappt:** Das Volumen ist nur machbar, weil jedes Reel *einfach* ist. Eine Frage, drei Punkte, fertig. Die Effekte von früher fallen weg.
 
@@ -94,7 +94,7 @@ Verteilung: ToFu 8 · MoFu 9 · BoFu 3. Säulen: L 10 · V 6 · T 4.
 
 | Woche | Drehblock 1 (Mo) | Drehblock 2 (Do) | Reels Mo–Fr | Karussells |
 |---|---|---|---|---|
-| **1 · 07.–13.12.** | Tag 1: Belohnung festlegen · Reels #17, #7, #1, #2, #9 drehen | #12, #4, #10, #14, #3 drehen | #17 · #7 · #1 · #2 · #9 | K1 · K2 · K3 |
+| **1 · 07.–13.12.** | Reels #17, #7, #1, #2, #9 drehen | #12, #4, #10, #14, #3 drehen | #17 · #7 · #1 · #2 · #9 | K1 · K2 · K3 |
 | **2 · 14.–20.12.** | #19, #6, #5, #13, #15 | #11, #16, #8, #18, #20 | #12 · #4 · #10 · #14 · #3 | K4 · K5 · K7 |
 | **3 · 21.–27.12.** | Neue Ideen aus Kommentaren/Fragebox | | #19 · #6 · #5 · #13 · #15 | K6 · K8 · K9 |
 | **4 · 28.12.–05.01.** | | | #11 · #16 · #8 · #18 · #20 | K10 · K11 · K12 |
