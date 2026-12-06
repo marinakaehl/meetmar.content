@@ -53,7 +53,7 @@ Quelle: Präsentation „Personal Brand. Personal Power.“ (85 Folien), übertr
 ### Hero Story
 | 01 Herkunft | 02 Bruch | 03 Aufstieg | 04 Heute |
 |---|---|---|---|
-| Umweltmonitoring, Kunstschule, Grafik und Mode. Mit Malus Geburt vor 5 Jahren der Schritt in die Selbstständigkeit: Network Marketing mit ätherischen Ölen, Yogalehrerin, erste Kurse. | **12.000 € Business-Coaching, in einer Zahlung, „rausgeballert“.** Ein starrer Plan, nichts Individuelles, kein Mindset. Sie wusste nicht, wo sie steht und was davon für sie relevant ist. Danach im Kreis gedreht. | Mit Geschäftspartnerin Anna ein Business mit **mehrfach sechsstelligem Umsatz** aufgebaut, **ohne virale Reels und ohne Ads**, nur durch Vertrauen und hochpreisige Programme. Dann bewusst beendet (auch das ohne Diagnose, nur aus dem Gefühl heraus). Danach Strategieberaterin für hunderte Frauen. | Sieht jeden Tag dieselben Muster: Google Ads und Skalierung, bevor die Zielgruppe klar ist. Baut MAR, die KI, die sie selbst gebraucht hätte: beim Start, beim Wachsen und beim Aufhören. Erste Unternehmerinnen in der Beta. |
+| Umweltmonitoring, Kunstschule, Grafik und Mode. Mit Malus Geburt 2021 (erster Sohn) der Schritt in die Selbstständigkeit: Network Marketing mit ätherischen Ölen, Yogalehrerin, erste Kurse. | **12.000 € Business-Coaching, in einer Zahlung, „rausgeballert“** (insgesamt über 36.000 €: 12k, 8k, 7k, 9k + viele kleine Kurse). Ein starrer Plan, nichts Individuelles, kein Mindset. Sie wusste nicht, wo sie steht und was davon für sie relevant ist. Danach im Kreis gedreht. | Nach der Geburt des zweiten Sohnes mit Geschäftspartnerin Anna **in einem Jahr** ein Business mit **mehrfach sechsstelligem Umsatz** aufgebaut, **ohne virale Reels und ohne Ads**, nur durch Vertrauen und hochpreisige Programme. Dann bewusst beendet (auch das ohne Diagnose, nur aus dem Gefühl heraus). Danach Strategieberaterin: **über 600 Kundinnen in 5 Jahren**, täglich mind. 4 Kundengespräche. | Sieht jeden Tag dieselben Muster: Google Ads und Skalierung, bevor die Zielgruppe klar ist. Baut MAR, die KI, die sie selbst gebraucht hätte: beim Start, beim Wachsen und beim Aufhören. Erste Unternehmerinnen in der Beta. |
 
 **Stärkster Beweis in der Story:** mehrfach sechsstellig **ohne Reels und ohne Ads**, nur durch Positionierung und Vertrauen. Das ist genau deine These. Gehört in mehrere Folgen.
 
@@ -149,6 +149,26 @@ Ideen sammeln (Podcasts, globale News, LinkedIn, Popkultur, andere Branchen, Res
 
 ---
 
+---
+
+## Teil 6: Marina persönlich – Story-Bank (wächst laufend)
+Quelle: Marinas Impulse vom 06.12.2026. Alles hier ist Material für Reels, Stories und Karussells. ⚠️ = vor Veröffentlichung kurz abstimmen.
+
+| Bereich | Fakt | Content-Brücke |
+|---|---|---|
+| **Familie** | Zwei Jungs. Business 2021 mit Geburt des ersten Sohnes (Malu) gestartet. Nach dem zweiten in 1 Jahr mehrfach sechsstellig (mit Geschäftspartnerin). Partner = Vater der Kinder, kocht aktuell. ⚠️ Kinder ohne Gesicht | Mama-Business, Prioritäten, „nur das, was zählt“ |
+| **Reisen** | Über 35 Länder, auch allein mit 2 Kindern, als das Business steil ging | Freiheit ist kein Zufall, sondern Klarheit |
+| **Georgien** ⚠️ | Mit Partner Grundstück in Georgien gekauft (er ist dort geboren, Kinder 50 % georgisch). Insgesamt 1 Monat dort gelebt, wird wieder verkauft | „Ganz oder gar nicht“ – Stärke und Preis |
+| **Sport** | Handstand seit 2019 auf dem Boden, erster kurzer Stand 2 Jahre später. 2026 Parallettes entdeckt → lange Holds, verschiedene Positionen. Human Flag (Level 2), Tuck Lever in Arbeit | **Das richtige Werkzeug** statt mehr Disziplin (= MAR). Fortschritt dauert, dann kommt der Sprung |
+| **Eigenheiten** | Süchtig nach Straight-Leg-Leggings („warum gab's die nicht schon immer?“). Steht entspannt unter gefühlt 60 °C heißen Duschen. Liebt Essen | Leichte ToFu-Reels und Stories, Persönlichkeit, Positionierungs-Bild |
+| **Arbeitsweise** | Sehr effizient. Idee im Kopf → wird umgesetzt. Immer ganz oder gar nicht. Sehr bildlich, sieht Dinge fertig vor sich und eignet sich jede Fähigkeit an. **MAR in 4 Tagen gebaut**, seit 2 Monaten mit Unternehmerinnen getestet und verfeinert | Macherin-Energie, „4 Tage gebaut, 2 Monate gefeilt“ |
+| **Investitionen** | Immer high risk: 12k, 8k, 7k, 9k + viele kleinere Kurse (> 36.000 €) | Kurs-Hopping, Diagnose vor Kauf |
+| **Herkunft im Business** | Network Marketing (Öle), Yogalehrerin, lange energetische Heilarbeit **unterrichtet** | Der eigene Bauchladen, nichts war umsonst |
+| **Zweifel** | Trotz 600+ Kundinnen manchmal „ich kann nix“. Morgens: „Für wen mache ich den Mist? Ich rede täglich mit 4 Kundinnen über Wachstum – warum bau ich nochmal mein eigenes?“ | Verletzlich, Impostor, Warum hinter MAR |
+| **Glaube** ⚠️ | Lebt mit Gott und Glauben | Nur wenn Marina es zeigen will |
+| **Intuition** ⚠️ | Sieht Dinge, bevor sie passieren | Polarisierend, nur bewusst einsetzen |
+
+
 ## Freigaben
 - ✅ Das sechsstellige Business mit der damaligen Geschäftspartnerin darf öffentlich erwähnt werden, ohne Namen.
 - ❌ Die Academy, mit der Marina arbeitet, wird nicht beim Namen genannt.
@@ -169,3 +189,4 @@ Ideen sammeln (Podcasts, globale News, LinkedIn, Popkultur, andere Branchen, Res
 | 06.12.2026 | 3 Worte festgelegt: ehrlich · klar · warm. Freigaben Zahlen/Privates. Säulen mit Funnel + AGIL verbunden (KURS-PERSONAL-BRAND.md §6), Stoff-Ebenen + Hebel in MAR-CONTENT-STRATEGIE.md. Copilot wird nach Feedback verbessert |
 | 06.12.2026 | Training „1K Followers in 30 Days“ übernommen → CHALLENGE-30-TAGE.md: 5 Reels/Woche (Talking Head, Minimal-Schnitt), 3 Karussells, 1 Story/Tag, 15 Min. Interaktion, Start 07.12. |
 | 06.12.2026 | Feedback: Challenge-Ideen „viel zu flach“ → Klartext-Version: jeder Hook muss wehtun oder widersprechen, ausformulierte Skripte. Belohnungen: 250 = Chiropraktiker, 1.000 = OACE-Outfit |
+| 06.12.2026 | Lebens-Impulse eingetragen (Teil 6 Story-Bank). Fakten korrigiert: Start 2021, 2 Söhne, sechsstellig in 1 Jahr, 600+ Kundinnen, > 36.000 € investiert, MAR in 4 Tagen gebaut. Challenge-Skripte damit überarbeitet (#3, #9, #13, #16–19, Reserve #21–22) |

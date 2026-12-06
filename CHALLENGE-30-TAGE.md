@@ -38,18 +38,18 @@ Max. ~90 Wörter pro Reel (≈ 40 s). Text im Bild = Hook in Großbuchstaben-Gef
 
 **#1 · Der Start der Challenge** · ToFu · Tabu ⚠️ *(Zahlen prüfen: Tage + Follower-Stand)*
 **Text:** 30 TAGE. 49 FOLLOWER.
-„Ich hab 30 Tage lang jeden Tag ein Reel gepostet. Mit Effekten, Schnitt, allem Drum und Dran. Ergebnis: 49 Follower. Und weißt du was? Ich war danach so ausgelaugt, dass ich keine Lust mehr hatte. Also mach ich's jetzt anders. Kein Schnickschnack. Nur ich und das, was ich in hunderten Strategiegesprächen wirklich sehe. Ziel: 1.000 in 30 Tagen. Bei 1.000 gönn ich mir ein neues Outfit. Bist du dabei?“
+„Ich hab 30 Tage lang jeden Tag ein Reel gepostet. Mit Effekten, Schnitt, allem Drum und Dran. Ergebnis: 49 Follower. Und weißt du was? Ich war danach so ausgelaugt, dass ich keine Lust mehr hatte. Also mach ich's jetzt anders. Kein Schnickschnack. Nur ich und das, was ich bei über 600 Kundinnen wirklich sehe. Ziel: 1.000 in 30 Tagen. Bei 1.000 gönn ich mir ein neues Outfit. Bist du dabei?“
 **CTA:** Folg mir und schau zu, ob ich's schaffe.
 
 **#2 · Die Branche lebt von deiner Unklarheit** · ToFu · Tabu
 **Text:** DEINE VERWIRRUNG IST EIN GESCHÄFTSMODELL
-„Je unklarer du bist, desto mehr Kurse kaufst du. Und die Coaching-Branche weiß das. Noch ein Webinar, noch ein Funnel-Kurs, noch ein Mastermind. Keiner fragt dich vorher: Wo stehst du eigentlich? Weil die ehrliche Antwort manchmal wäre: Du brauchst diesen Kurs gerade gar nicht. Ich hab das selbst erlebt, mit 12.000 €.“
+„Je unklarer du bist, desto mehr Kurse kaufst du. Und die Coaching-Branche weiß das. Noch ein Webinar, noch ein Funnel-Kurs, noch ein Mastermind. Keiner fragt dich vorher: Wo stehst du eigentlich? Weil die ehrliche Antwort manchmal wäre: Du brauchst diesen Kurs gerade gar nicht. Ich hab das selbst erlebt, mit über 36.000 €.“
 **CTA:** „Bevor du das nächste Mal kaufst: Frag, welches Problem du *genau* lösen willst.“
 
-**#3 · 12.000 € rausgeballert** · ToFu · Tabu
-**Text:** 12.000 €. IN EINER ZAHLUNG.
-„Ich hab 12.000 € für ein Business-Coaching bezahlt. In einer Zahlung. Rausgeballert. Und weißt du, was ich danach hatte? Einen starren Plan, der für hundert andere genauso galt. Keiner hat mich gefragt, wo ich stehe. Ich bin danach Monate im Kreis gelaufen. 400 Kreise. Das Geld war nicht das Schlimmste. Das Schlimmste war die Zeit.“
-**CTA:** „Kommentier ‚Kreis‘, wenn du das kennst.“
+**#3 · 36.000 € in Coachings** · ToFu · Tabu
+**Text:** 36.000 € IN COACHINGS
+„12.000. 8.000. 7.000. 9.000. Plus unzählige kleine Kurse. Ich hab über 36.000 € in mich und mein Business gesteckt. Ich war immer high risk unterwegs. Das Problem war nie das Geld. Das Problem war: Ich wusste nicht, welches Problem ich eigentlich lösen will. Also hab ich gekauft, was laut war. Nicht, was dran war.“
+**CTA:** „Wie viel hast du schon investiert? Nur die Zahl.“
 
 **#4 · Du bist austauschbar** · ToFu · Lehrreich
 **Text:** DU HAST KEIN SICHTBARKEITSPROBLEM
@@ -68,7 +68,7 @@ Max. ~90 Wörter pro Reel (≈ 40 s). Text im Bild = Hook in Großbuchstaben-Gef
 
 **#7 · Sechsstellig ohne virales Reel** · ToFu · Tabu
 **Text:** SECHSSTELLIG. 0 VIRALE REELS. 0 ADS.
-„Wir haben ein Business mit mehrfach sechsstelligem Umsatz aufgebaut. Ohne ein einziges virales Reel. Ohne einen Euro für Ads. Und trotzdem erzählt dir jeder, du brauchst Reichweite. Was wirklich verkauft hat: Klarheit, wer wir sind. Vertrauen. Und den Mut, hochpreisig zu verkaufen. Reichweite ist der lauteste Mythos dieser Branche.“
+„Wir haben in einem Jahr ein Business mit mehrfach sechsstelligem Umsatz aufgebaut. Ohne ein einziges virales Reel. Ohne einen Euro für Ads. Und trotzdem erzählt dir jeder, du brauchst Reichweite. Was wirklich verkauft hat: Klarheit, wer wir sind. Vertrauen. Und den Mut, hochpreisig zu verkaufen. Reichweite ist der lauteste Mythos dieser Branche.“
 **CTA:** „Speicher dir das für den Tag, an dem du wieder Follower zählst.“
 
 **#8 · 10k-Monate in 90 Tagen** · ToFu · Tabu
@@ -76,9 +76,9 @@ Max. ~90 Wörter pro Reel (≈ 40 s). Text im Bild = Hook in Großbuchstaben-Gef
 „… verkauft dir seinen eigenen 10k-Monat. Ehrlich, Honey. Business wird nicht über Nacht stabil. Ich hab sechsstellig gemacht, und das ist nicht über Nacht passiert. Wer dir ein Über-Nacht-Ergebnis verspricht, kennt dein Business nicht mal. Woher soll er wissen, was bei dir in 90 Tagen passiert?“
 **CTA:** „Kommentier 🚩, wenn du so ein Versprechen schon mal gekauft hast.“
 
-**#9 · Bauchladen = Angst** · ToFu · Lehrreich
-**Text:** DEIN BAUCHLADEN IST KEINE VIELSEITIGKEIT
-„Coaching, Yoga, Energiearbeit, und dann noch Social Media für andere. Du nennst es vielseitig. Ich nenn es: Angst, dich festzulegen. Weil festlegen heißt, dass es schiefgehen kann. Aber weißt du, was garantiert schiefgeht? Wenn keiner versteht, wofür er dich bucht. Ich weiß das, ich war selbst Yogalehrerin mit Öl-Business.“
+**#9 · Der größte Bauchladen** · ToFu · Verletzlich
+**Text:** ICH HATTE DEN GRÖSSTEN BAUCHLADEN VON ALLEN
+„Yoga unterrichtet. Ätherische Öle verkauft. Jahrelang energetische Heilarbeit unterrichtet. Ich weiß, wie sicher sich ein Bauchladen anfühlt. Und ich weiß, wie schwer es ist, so zu verkaufen. Weil keiner versteht, wofür er dich eigentlich bucht. Dein Bauchladen ist keine Vielseitigkeit, Honey. Es ist die Angst, dich festzulegen.“
 **CTA:** „Wie viele Angebote hast du gerade? Nur die Zahl.“
 
 **#10 · Kein Business, ein Hobby** · MoFu · Lehrreich
@@ -96,10 +96,10 @@ Max. ~90 Wörter pro Reel (≈ 40 s). Text im Bild = Hook in Großbuchstaben-Gef
 „ChatGPT beantwortet jede Frage. Auch die falsche. Du fragst ‚Wie bekomme ich mehr Reichweite?‘, und es gibt dir zehn Tipps. Super. Nur dass Reichweite vielleicht gar nicht dein Problem ist. Eine KI, die nicht nachfragt, macht dich nicht klüger. Sie macht dich nur schneller falsch. Deshalb fragt MAR erst nach.“
 **CTA:** Kommentiere MAR.
 
-**#13 · KI macht Content billig** · ToFu · Lehrreich
-**Text:** KI MACHT CONTENT BILLIG
-„Jede kann jetzt in fünf Minuten dreißig Posts generieren. Das heißt: Content ist nichts mehr wert. Was dafür teurer wird? Du. Dein Gesicht, deine Geschichte, deine Meinung. 2027 gewinnt nicht, wer den geilsten Content macht. Sondern wer am klarsten ist. Wenn dein Content auch von einer KI sein könnte, ist er austauschbar.“
-**CTA:** „Lass uns wetten. Kommentier ‚klar‘ oder ‚Content‘.“
+**#13 · MAR in 4 Tagen** · MoFu · Lehrreich
+**Text:** 4 TAGE GEBAUT. 2 MONATE GEFEILT.
+„Ich hatte keine Ahnung, wie man eine KI baut. Und trotzdem stand MAR nach vier Tagen. Weil ich so bin: Wenn eine Idee in meinem Kopf ist, setz ich sie um. Ganz oder gar nicht. Seitdem feile ich seit zwei Monaten mit echten Unternehmerinnen daran. Die Idee war schnell. Das Gute daran braucht Zeit. Genau wie bei deinem Angebot.“
+**CTA:** Kommentiere MAR, wenn du es testen willst.
 
 **#14 · Prokrastination mit Ästhetik** · ToFu · Lehrreich
 **Text:** DEIN LOGO IST NICHT DAS PROBLEM
@@ -111,34 +111,45 @@ Max. ~90 Wörter pro Reel (≈ 40 s). Text im Bild = Hook in Großbuchstaben-Gef
 „Ich hatte ein Business mit sechsstelligem Umsatz. Und ich hab's beendet. Aus dem Bauch heraus. Ohne mir einmal anzuschauen: Was läuft eigentlich gerade? Was davon will ich behalten? Bauchgefühl ist super. Aber es ist keine Diagnose. Hör auf deinen Körper, aber kauf dir nicht jeden Gedanken ab.“
 **CTA:** „Welche große Entscheidung triffst du gerade aus dem Bauch?“
 
-**#16 · Die Tipps sind für jemand anderen** · ToFu · Lehrreich
-**Text:** 90 % DER BUSINESS-TIPPS HIER SIND FÜR DICH FALSCH
-„Nicht, weil sie schlecht sind. Sondern weil sie für eine andere Phase sind. Skalieren, wenn du noch keine fünf Kundinnen hast. Ads schalten, bevor klar ist, wer kaufen soll. Ich sehe das jeden Tag. Die Frage ist nie: Was ist ein guter Tipp? Die Frage ist: Was ist für *mich* gerade dran?“
-**CTA:** „Welchen Tipp hast du umgesetzt, der nichts gebracht hat?“
+**#16 · 600 Kundinnen und „ich kann nix“** · ToFu · Verletzlich
+**Text:** 600 KUNDINNEN. UND TROTZDEM: „ICH KANN NIX.“
+„Ich hab in fünf Jahren über 600 Kundinnen begleitet. Ich rede jeden Tag mit mindestens vier Frauen über ihr Business. Und trotzdem gibt es Tage, da denk ich: Ich kann nix. Wenn's dir auch so geht: Das Gefühl ist kein Beweis. Es ist nur ein Gefühl. Schau auf das, was du getan hast. Nicht auf das, was du heute fühlst.“
+**CTA:** „Schreib eine Zahl, auf die du stolz bist.“
 
-**#17 · Selbstständig mit Baby** · MoFu · Verletzlich ⚠️
-**Text:** KEINER SAGT DIR, WIE ES MIT BABY WIRKLICH IST
-„Ich bin selbstständig geworden, als mein Sohn geboren wurde. Und alle haben von Freiheit geredet. Was keiner erzählt: Du arbeitest in Mittagsschläfen. Du verkaufst mit einem Kind auf dem Arm. Und du hast null Zeit für 400 Kreise. Genau deshalb hab ich gelernt, nur noch das zu machen, was wirklich zählt.“
+**#17 · Erstes Kind, zweites Kind** · MoFu · Verletzlich ⚠️
+**Text:** 1. KIND: BUSINESS GESTARTET. 2. KIND: SECHSSTELLIG.
+„Mein Business hab ich gestartet, als mein erster Sohn 2021 auf die Welt kam. Als mein zweiter kam, haben meine Geschäftspartnerin und ich in einem Jahr ein mehrfach sechsstelliges Business gebaut. Und ich bin in der Zeit mit zwei Kindern allein durch die Welt gereist. Nicht, weil ich Superwoman bin. Sondern weil ich nur noch das gemacht hab, was wirklich zählt.“
 **CTA:** „Mamas im Business, wo seid ihr?“
 
-**#18 · Network Marketing** · MoFu · Verletzlich ⚠️
-**Text:** ICH HAB MIT NETWORK MARKETING ANGEFANGEN
-„Ja. Ätherische Öle. Mein erstes Business. Viele lachen da drüber. Ich nicht. Da hab ich gelernt, dass Verkaufen Beziehung ist, nicht Druck. Was mir gefehlt hat: ein Plan, der zu *mir* passt, nicht zum System. Genau diese Lücke hat mich bis zu MAR gebracht.“
-**CTA:** „Womit hast du angefangen? Keine Scham hier.“
+**#18 · „Für wen mach ich den Mist?“** · MoFu · Verletzlich
+**Text:** „FÜR WEN MACH ICH DEN MIST EIGENTLICH?“
+„Manchmal wach ich morgens auf und denk genau das. Ich helfe jeden Tag Frauen, ihr Business wachsen zu lassen. Warum bau ich jetzt nochmal eins von vorn? Mit einem neuen Account? Weil ich jeden Tag sehe, wie viel Geld und Zeit Frauen verbrennen, nur weil ihnen keiner die richtige Frage stellt. Dafür. Auch an den Tagen, an denen ich keinen Bock hab.“
+**CTA:** „Für wen machst du es?“
 
-**#19 · Die Montagsfrage** · ToFu · Lehrreich
-**Text:** DIE FRAGE, DIE MIR TAUSENDE € GESPART HAT
-„Jeden Montag stell ich mir eine Frage, bevor ich irgendwas mache: ‚Was ist gerade wirklich dran?‘ Nicht, was ist laut. Nicht, was die anderen machen. Was ist bei *mir* dran. Hätte ich mir die früher gestellt, hätte ich mir 12.000 € und ein Jahr im Kreis gespart.“
-**CTA:** „Stell sie dir jetzt und schreib die Antwort in die Kommentare.“
+**#19 · 7 Jahre für diesen Handstand** · ToFu · Verletzlich/Bericht
+**Bild:** Start im Handstand auf den Parallettes, dann absetzen und reden.
+**Text:** 7 JAHRE FÜR DIESEN HANDSTAND
+„2019 hab ich angefangen, Handstand zu üben. Auf dem Boden. Zwei Jahre, bis ich zum ersten Mal kurz stand. Dann, 2026, hab ich Parallettes entdeckt. Und plötzlich steh ich ewig. Verschiedene Positionen, sogar Human Flag. Ich hab mich nicht verändert. Das Werkzeug hat sich verändert. Im Business ist es genauso: Manchmal fehlt dir nicht Disziplin. Sondern das richtige Werkzeug.“
+**CTA:** „Was übst du schon viel zu lange auf dem Boden?“
 
 **#20 · Warum ich MAR gebaut hab** · BoFu · Verletzlich
 **Text:** ICH HAB DIE KI GEBAUT, DIE ICH GEBRAUCHT HÄTTE
-„Nach 12.000 € Coaching. Nach einem sechsstelligen Business, das ich aus dem Bauch beendet hab. Nach hunderten Frauen, die alle dieselbe falsche Frage stellen. Hab ich MAR gebaut. Eine KI, die nicht sofort antwortet, sondern erst nachfragt. Und dir dann zeigt, was in deinem Business wirklich dran ist. Ohne 15.000-€-Coaching.“
+„Nach über 36.000 € in Coachings. Nach einem sechsstelligen Business, das ich aus dem Bauch beendet hab. Nach über 600 Kundinnen, die alle dieselbe falsche Frage stellen. Hab ich MAR gebaut. Eine KI, die nicht sofort antwortet, sondern erst nachfragt. Und dir dann zeigt, was in deinem Business wirklich dran ist. Ohne 15.000-€-Coaching.“
 **CTA:** Kommentiere MAR und sei bei den ersten 20 dabei.
+
+**#21 · Georgien: ganz oder gar nicht** · ToFu · Verletzlich ⚠️ *(Reserve)*
+**Text:** GRUNDSTÜCK GEKAUFT. 1 MONAT GELEBT. VERKAUFT.
+„Wir haben ein Grundstück in Georgien gekauft. Der Vater meiner Kinder ist dort geboren, die Jungs sind halb georgisch. Insgesamt haben wir einen Monat dort gelebt. Und jetzt verkaufen wir es wieder. Bei mir ist es immer ganz oder gar nicht. Das ist meine größte Stärke. Und manchmal kostet es mich. Der Unterschied? Ob ich vorher die richtige Frage gestellt hab.“
+**CTA:** „Ganz oder gar nicht – oder Schritt für Schritt? Was bist du?“
+
+**#22 · Straight-Leg-Leggings** · ToFu · Lehrreich *(Reserve, leicht & witzig)*
+**Text:** WARUM GAB ES DAS NICHT SCHON IMMER?
+„Ich bin süchtig nach Straight-Leg-Leggings. Ich frag mich jeden Tag: Warum gab's die nicht schon immer? Bequem wie Leggings, sieht aus wie eine richtige Hose. Und genau das ist gute Positionierung: ein Problem, das jede kennt, so einfach gelöst, dass alle denken: Warum gab's das nicht früher? Kann man das über dein Angebot sagen?“
+**CTA:** „Team Straight Leg oder Team klassisch?“
 
 ---
 
-Verteilung: ToFu 11 · MoFu 5 · BoFu 4. „Kommentiere MAR“: #6, #12, #20 (+ #4 als Kommentar-Spiel).
+Verteilung #1–20: ToFu 10 · MoFu 7 · BoFu 3 (+ #6 Einwände). Reserve #21–22 für Ausfälle oder Woche 3. „Kommentiere MAR“: #6, #12, #20 (+ #4 als Kommentar-Spiel).
 
 ---
 
@@ -146,7 +157,7 @@ Verteilung: ToFu 11 · MoFu 5 · BoFu 4. „Kommentiere MAR“: #6, #12, #20 (+ 
 
 | # | Aus Reel | Karussell |
 |---|---|---|
-| K1 | #3 | **Die 12.000-€-Rechnung:** was drin war, was gefehlt hat, was es mich wirklich gekostet hat |
+| K1 | #3 | **Die 36.000-€-Rechnung:** 12k, 8k, 7k, 9k – was drin war, was gefehlt hat |
 | K2 | #2 | **5 Sätze, mit denen dir Coaches Kurse verkaufen, die du nicht brauchst** (Muster, keine Namen) |
 | K3 | #9 | **Welcher Unternehmerinnen-Typ bist du?** Bauchladen, Kurssammlerin, Ästhetik-Bastlerin, Macherin |
 | K4 | #7 | **Sechsstellig ohne Ads: was wirklich verkauft hat** |
@@ -154,9 +165,9 @@ Verteilung: ToFu 11 · MoFu 5 · BoFu 4. „Kommentiere MAR“: #6, #12, #20 (+ 
 | K6 | #1 | **30 Tage Reels: meine echten Zahlen** (Zwischenstand) |
 | K7 | #16 | **Tipps, die dir in deiner Phase schaden** (Start · Wachsen · Skalieren) |
 | K8 | #15 | **Was ich beim Aufhören falsch gemacht hab** ⚠️ |
-| K9 | #5 | **Kurse, die ich gekauft und nie angefangen hab** |
+| K9 | #19 | **7 Jahre Handstand: was mir das übers Business beigebracht hat** (Fotos 2019 → 2026) |
 | K10 | #13 | **KI-Content vs. dein Content:** woran man den Unterschied sofort sieht |
-| K11 | #20 | **Von Öl-Business bis zur eigenen KI** in 7 Slides ⚠️ |
+| K11 | #20 | **Von Öl-Business über Heilarbeit bis zur eigenen KI** in 7 Slides ⚠️ |
 | K12 | #1 | **30 Tage später: das Ergebnis** (Abschluss, im neuen Outfit) |
 
 ---|---|---|
@@ -189,10 +200,10 @@ Verteilung: ToFu 11 · MoFu 5 · BoFu 4. „Kommentiere MAR“: #6, #12, #20 (+ 
 
 | Woche | Drehblock 1 (Mo) | Drehblock 2 (Do) | Reels Mo–Fr | Karussells |
 |---|---|---|---|---|
-| **1 · 07.–13.12.** | #1, #3, #4, #2, #10 | #7, #12, #14, #11, #6 | #1 · #3 · #4 · #2 · #10 | K1 · K2 · K3 |
-| **2 · 14.–20.12.** | #13, #9, #8, #5, #16 | #15, #19, #17, #18, #20 | #7 · #12 · #14 · #11 · #6 | K4 · K5 · K6 |
+| **1 · 07.–13.12.** | #1, #3, #4, #2, #19 | #7, #12, #14, #11, #6 | #1 · #3 · #4 · #2 · #19 | K1 · K2 · K3 |
+| **2 · 14.–20.12.** | #13, #9, #8, #5, #16 | #15, #10, #17, #18, #20 | #7 · #12 · #14 · #11 · #6 | K4 · K5 · K6 |
 | **3 · 21.–27.12.** | Neue Ideen aus Kommentaren/Fragebox | | #13 · #9 · #8 · #5 · #16 | K7 · K8 · K9 |
-| **4 · 28.12.–05.01.** | | | #15 · #19 · #17 · #18 · #20 | K10 · K11 · K12 |
+| **4 · 28.12.–05.01.** | | | #15 · #10 · #17 · #18 · #20 | K10 · K11 · K12 |
 
 **Start mit #1 („30 Tage. 49 Follower.“):** macht die Challenge und deine Belohnung öffentlich. Die Leute schauen zu, ob du es schaffst.
 
