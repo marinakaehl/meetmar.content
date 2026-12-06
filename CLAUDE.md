@@ -4,7 +4,7 @@ Lies vor jeder Content-Arbeit (Skripte, Beschreibungen, Cover, Schnitt):
 1. `BRAND.md`: Marinas Marke, Versprechen, Hero Story, Haltung, Feindbild, Sprache, Freigaben. **Lebendige Datengrundlage**: Neue Infos von Marina hier eintragen und im Logbuch vermerken.
 2. `STYLE.md`: Look, Farben, Schriften, Effekt-Bibliothek.
 3. `FAELLE.md`: Fall-Bank (echte Fälle nur anonym und mit Einverständnis, sonst „NACHGESTELLT“).
-4. Aktueller Wochenplan (`WOCHE-*.md`, `TAG-*.md`) und `marktanalyse/` (Branch `claude/gallant-lovelace-ppq85e`).
+4. **Aktueller Plan: `CHALLENGE-30-TAGE.md` (ab 07.12.)**, dazu `KURS-PERSONAL-BRAND.md`. Ältere Pläne: `WOCHE-*.md`, `TAG-*.md` und `marktanalyse/` (Branch `claude/gallant-lovelace-ppq85e`).
 
 Regeln:
 - **Marina ist in jeder Folge ab Bild 1 im Bild** (Text-/Chat-only-Reels liefen mit ~30 Aufrufen deutlich schlechter). Chats und Karten nur noch als Effekt über ihr.
