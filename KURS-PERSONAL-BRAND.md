@@ -58,12 +58,11 @@ Du hast gesagt: zu anstrengend, unpersönlich, gestellt. Der Kurs gibt die Antwo
 | Tabu | Wie du es zeigst |
 |---|---|
 | Was Coachings *wirklich* kosten, und was sie bringen | Die 12.000 € als Rechnung: was du bekommen hast, was gefehlt hat |
-| Was es kostet, eine KI zu bauen | Tools, Stunden, Ausgaben pro Monat (so offen, wie du magst) |
 | Follower-Zahlen eines Neustarts | „49 Follower nach 30 Tagen. Ich zeig's trotzdem.“ |
 | Warum Coaches selten sagen, wenn ihr Angebot dir nichts bringt | Diagnose vor Verkauf (passt zu deinem Feindbild) |
 | Umsatz vs. was übrig bleibt | Nur wenn du willst. Sechsstellig ist freigegeben, konkrete Zahlen nicht. |
 
-> ⚠️ **Deine Grenze entscheidet.** Alles, was persönlich oder finanziell ist, schreib ich nur, wenn du es freigibst. Ich trage Freigaben in BRAND.md ein.
+> ✅ **Freigabe 06.12.:** Zahlen aus der Vergangenheit (12.000 €, sechsstellig, Follower-Zahlen) dürfen raus. Aktuelle MAR-Kosten: nicht, gibt es noch nicht. Privates entscheidet Marina pro Idee.
 
 ---
 
@@ -72,7 +71,7 @@ Du hast gesagt: zu anstrengend, unpersönlich, gestellt. Der Kurs gibt die Antwo
 | Stufe | Dein Entwurf |
 |---|---|
 | **1. Wer** | Frauen, die ein Business aufbauen oder wachsen wollen, schon Geld in Kurse/Coachings gesteckt haben und trotzdem im Kreis drehen. Kein Einsteiger-Hobby, echtes Business. |
-| **2. Erster Eindruck – 3 Worte** | Vorschlag: **ehrlich · klar · warm** (Alternativen: nachfragend, frech, bodenständig). *Du wählst.* |
+| **2. Erster Eindruck – 3 Worte** | ✅ **ehrlich · klar · warm** (festgelegt 06.12.) |
 | **3. Geben – 3 Probleme** | 1. „Ich weiß nicht, was *jetzt* dran ist.“ → die richtige Frage finden · 2. „Ich kaufe Lösung um Lösung.“ → Diagnose vor dem nächsten Kurs · 3. „Ich trau mich nicht zu verkaufen.“ → die Sales-Katze rauslassen |
 | **4. Dranbleiben** | 3 Reels pro Woche, die dich nicht auslaugen: 1× Bericht/Experiment (Säule 1), 1× persönlich (Säule 2), 1× tabu oder MAR in Aktion (Säule 3). Minimal geschnitten, echter Raum. |
 | **5. Zeit** | 90 % lesen still mit. Ziel ist nicht Viralität, sondern die 1 %, die mit MAR arbeiten wollen. Woche für Woche. |
@@ -84,3 +83,30 @@ Du hast gesagt: zu anstrengend, unpersönlich, gestellt. Der Kurs gibt die Antwo
 2. Ein **erstes Shift-Reel** (Säule 2): „Ich bin müde vom Content“, das macht den Neustart sichtbar.
 3. Einen **Wochenplan mit 3 Reels**, je eine Säule, mit minimalem Schnitt.
 4. Die Säulen auch in **MAR-CONTENT-STRATEGIE.md** ergänzen (in eigenen Worten, nicht aus dem Kurs).
+
+---
+
+## 6. Unser System: Säulen × Funnel × AGIL (nichts davon fliegt raus)
+
+Die Säulen sagen, **woraus** ein Post gemacht ist. Der Funnel sagt, **welchen Job** er hat. AGIL sagt, **wie er gebaut** ist. Jede Idee bekommt alle drei.
+
+| | **ToFu · Aufmerksamkeit** | **MoFu · Vertrauen** | **BoFu · Entscheidung** |
+|---|---|---|---|
+| **Lehrreich / Bericht** | „30 Tage Reels, meine echten Zahlen“ | „Ich hab MAR auf mein Business losgelassen: 60/100“ | „So sieht der Copilot bei einer Beta-Kundin aus“ (anonym) |
+| **Verletzlich** | „Ich bin müde vom Content“ | „Ich hab mein erfolgreichstes Business aus dem Bauch beendet“ | „Warum ich MAR gebaut hab: die KI, die ich selbst gebraucht hätte“ |
+| **Tabu / transparent** | „12.000 € in einer Zahlung. Das hab ich bekommen.“ | „Sechsstellig ohne virale Reels und ohne Ads“ | „Es ist nicht zu teuer. Sie sehen den Wert noch nicht.“ → Kommentiere MAR |
+
+**AGIL bleibt das Gerüst jedes Reels**, auch wenn es locker gedreht ist:
+- **A – Anker:** der erste Satz. Zahl, Geständnis oder Konflikt. Text ab Bild 1.
+- **G – Geschichte:** *ein* echter Moment (Säule 2 und 3 liefern den automatisch).
+- **I – Illustration:** ein Bild aus dem Alltag oder der echte Bildschirm (Copilot, Zahlen).
+- **L – Lektion:** ein Satz zum Merken + Schritt für heute. Bei BoFu: „Kommentiere MAR“.
+
+**Wochen-Rhythmus (3 Reels, wenig Schnitt):**
+| Tag | Säule | Funnel | Dreh |
+|---|---|---|---|
+| Mo/Di | Lehrreich / Bericht | ToFu oder MoFu | Gesicht + Bildschirmaufnahme |
+| Mi/Do | Verletzlich | MoFu | ein Take, echter Raum |
+| Fr/Sa | Tabu oder MAR in Aktion | ToFu oder BoFu (abwechselnd) | ein Take, Zahl als Text |
+
+Über einen Monat ergibt das ungefähr 40 % ToFu, 40 % MoFu, 20 % BoFu.

@@ -89,6 +89,7 @@ Regel aus der Präsentation: **Kritik trifft das Muster, nie die Person.** Keine
 | **Bewusst vermeiden** | „massiv/massivst“ höchstens einmal pro Folge (wird sonst Füllwort) | |
 
 **Rituale:** Stempel TAG X · Serien-Leiste · Sonnenfleck-Studio · Zettel „– Marina“ · „Folg mir für Tag X“ · MAR-Chat im Bild.
+**Erster Eindruck (3 Worte, festgelegt 06.12.):** ehrlich · klar · warm.
 **Werte:** Ehrlichkeit · Nachfragen · Ermutigung.
 **Zugehörigkeit:** Founding 20. Ein Community-Name ist noch offen („die Fragenden“ ist raus). Lieber warten, bis die Community selbst einen Begriff aufbringt.
 **Zeigen statt erzählen:** MAR-Chat und Stempel im Bild, **echte MAR-Oberfläche** zeigen.
@@ -151,6 +152,9 @@ Ideen sammeln (Podcasts, globale News, LinkedIn, Popkultur, andere Branchen, Res
 ## Freigaben
 - ✅ Das sechsstellige Business mit der damaligen Geschäftspartnerin darf öffentlich erwähnt werden, ohne Namen.
 - ❌ Die Academy, mit der Marina arbeitet, wird nicht beim Namen genannt.
+- ✅ Zahlen aus der Vergangenheit (12.000 € Coaching, sechsstellig, Follower-/Reel-Zahlen) dürfen gezeigt werden.
+- ❌ Aktuelle MAR-Kosten: vorerst nicht (gibt es noch keine).
+- ⏳ Privates: Marina entscheidet pro Idee.
 
 ## Logbuch
 | Datum | Neu hinzugekommen |
@@ -162,3 +166,4 @@ Ideen sammeln (Podcasts, globale News, LinkedIn, Popkultur, andere Branchen, Res
 | 06.12.2026 | Content-Shift: bisheriger Stil zu anstrengend, unpersönlich, gestellt → neu ausrichten. Erster MAR-Copilot fertig (Kundin sieht ihr komplettes Business im Überblick). Neue Content-Produkte gekauft (Details folgen). |
 | 06.12.2026 | Kurs „Personal Brand“ Teil 1 (gekauft) ausgewertet: 3 Säulen lehrreich/verletzlich/tabu, Experimente als Content, 90/9/1. Siehe KURS-PERSONAL-BRAND.md. Offen: 3 Worte, Freigaben für Persönliches/Zahlen |
 | 06.12.2026 | MAR-Copilot gesehen (Screens): Business Health /100 mit 5 Bereichen (Markt & Zielgruppe, Positionierung, Angebot & Nutzen, Botschaft & Sichtbarkeit, Vertrauen & Vertrieb), Nordstern-Ziel, System-Brücke, nächster Schritt, Angebotsfelder, Instagram- & Content-Radar (Wochenrhythmus, Zielwerte aus MAR-CONTENT-STRATEGIE). Bestes Zeige-Material für Content |
+| 06.12.2026 | 3 Worte festgelegt: ehrlich · klar · warm. Freigaben Zahlen/Privates. Säulen mit Funnel + AGIL verbunden (KURS-PERSONAL-BRAND.md §6), Stoff-Ebenen + Hebel in MAR-CONTENT-STRATEGIE.md. Copilot wird nach Feedback verbessert |

@@ -31,6 +31,17 @@ MAR erzeugt keine Idee, solange diese Felder leer sind. Fehlt etwas, fragt MAR z
 
 **Brücke für ToFu:** großes Thema (was viele gerade bewegt) → *ihre* Perspektive darauf → was das mit ihrem Angebot zu tun hat.
 
+### Stoff-Ebenen: woraus ein Post gemacht ist
+Jede Idee speist sich aus einer von drei Ebenen. MAR achtet darauf, dass alle drei im Plan vorkommen.
+
+| Ebene | Inhalt | Leichtestes Format |
+|---|---|---|
+| **Wissen & Bericht** | Ihr bestes Fachwissen. Am stärksten als Test mit Ergebnis: „Ich hab X ausprobiert, das ist passiert.“ | Gesicht + Bildschirm oder Notiz |
+| **Persönliches** | Erlebtes, das anderen weiterhilft: Umwege, Zweifel, Wendepunkte | ein Take, echter Ort |
+| **Klartext** | Was in ihrer Branche gern verschwiegen wird: Kosten, Fehler, Zahlen aus der Vergangenheit | ein Take, Zahl als Text |
+
+Die Kundin legt fest, was sie teilen will (Zahlen ja/nein, Privates ja/nein). MAR schlägt nie etwas vor, das sie ausgeschlossen hat.
+
 ---
 
 ## 3. Dramaturgie jeder Idee (4 Schritte)
@@ -56,14 +67,15 @@ MAR erzeugt keine Idee, solange diese Felder leer sind. Fehlt etwas, fragt MAR z
 ---
 
 ## 5. Ideen-Rezept (so erzeugt MAR 3 Ideen)
-1. Wähle die Funnel-Stufe, die im aktuellen Plan der Kundin zu kurz kommt.
-2. Kombiniere **1 Haltung oder Feindbild** + **1 Element aus Geschichte oder Beweis** + **1 Alltagsbild**.
-3. Schreibe den Anker in **4 Varianten** (Zahl · Geständnis · Konflikt · umgedrehtes Klischee) und lass die Kundin wählen.
-4. Formuliere die Idee in **ihrer Sprache** (gespeicherte Wörter verwenden).
-5. Ergänze: Format-Vorschlag (Reel, Karussell, Story) · Kommentar-Aufgabe · Brücke zum Angebot.
-6. Prüfe gegen die Anti-Generisch-Regeln. Fällt eine durch, neu formulieren.
+1. Wähle die Funnel-Stufe und die Stoff-Ebene, die im aktuellen Plan der Kundin zu kurz kommen.
+2. Starte beim **aktuellen Hebel aus der Diagnose** (z. B. Positionierung 50 % → Idee zahlt auf Positionierung ein).
+3. Kombiniere **1 Haltung oder Feindbild** + **1 Element aus Geschichte oder Beweis** + **1 Alltagsbild**.
+4. Schreibe den Anker in **4 Varianten** (Zahl · Geständnis · Konflikt · umgedrehtes Klischee) und lass die Kundin wählen.
+5. Formuliere die Idee in **ihrer Sprache** (gespeicherte Wörter verwenden).
+6. Ergänze: Format-Vorschlag (Reel, Karussell, Story) · Kommentar-Aufgabe · Brücke zum Angebot.
+7. Prüfe gegen die Anti-Generisch-Regeln. Fällt eine durch, neu formulieren.
 
-**Ausgabe pro Idee:** Funnel-Stufe · Anker · Geschichte (1–2 Sätze) · Bild · Erkenntnis + Schritt · Format · Kommentar-Aufgabe · Brücke zum Angebot.
+**Ausgabe pro Idee:** Funnel-Stufe · Stoff-Ebene · Hebel · Anker · Geschichte (1–2 Sätze) · Bild · Erkenntnis + Schritt · Format · Kommentar-Aufgabe · Brücke zum Angebot.
 
 ---
 
