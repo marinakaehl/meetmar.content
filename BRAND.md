@@ -160,3 +160,4 @@ Ideen sammeln (Podcasts, globale News, LinkedIn, Popkultur, andere Branchen, Res
 | 19.11.2026 | Freigabe sechsstelliges Business. Academy bleibt ungenannt |
 | 20.11.2026 | MAR-Updates: Sprachfunktion (alles einsprechen), erste Akquise-Playbooks, Tone of Voice geglättet (Sparringspartnerin statt „hochgestochene Tarantel“/Politiker). Bild: „Schweizer Taschenmesser in der Hosentasche“ |
 | 06.12.2026 | Content-Shift: bisheriger Stil zu anstrengend, unpersönlich, gestellt → neu ausrichten. Erster MAR-Copilot fertig (Kundin sieht ihr komplettes Business im Überblick). Neue Content-Produkte gekauft (Details folgen). |
+| 06.12.2026 | Kurs „Personal Brand“ Teil 1 (gekauft) ausgewertet: 3 Säulen lehrreich/verletzlich/tabu, Experimente als Content, 90/9/1. Siehe KURS-PERSONAL-BRAND.md. Offen: 3 Worte, Freigaben für Persönliches/Zahlen |
