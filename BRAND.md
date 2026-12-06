@@ -45,7 +45,7 @@ Quelle: Präsentation „Personal Brand. Personal Power.“ (85 Folien), übertr
 ### Die 4 Fragen
 | Frage | Antwort |
 |---|---|
-| **Wer bin ich?** | Unternehmerin seit 5 Jahren (Start mit der Geburt von Sohn Malu). Eigentlich Umweltmonitoring, Kunstschule, Grafik- und Modedesign. Technik-affin. Beobachtet klar und wertfrei. Hat Menschen schon immer im Mindset begleitet. Heute Business-Mentorin für hunderte Frauen und Gründerin von MAR. |
+| **Wer bin ich?** | Unternehmerin seit 5 Jahren (Start mit der Geburt von Sohn Malu). Eigentlich Umweltmonitoring, Kunstschule, Grafik- und Modedesign. Technik-affin. Beobachtet klar und wertfrei. Hat Menschen schon immer im Mindset begleitet. Heute Business-Mentorin (über 600 Kundinnen in 5 Jahren) und Gründerin von MAR. Zwei Söhne. |
 | **Wofür stehe ich?** | Die richtige Frage vor der schnellen Antwort. Diagnose vor Entscheidung. Ehrlich, warm, mit Augenzwinkern. Positionierung, Messaging und Vertrieb sind ein lernbares Skillset, kein fremdes Universum. |
 | **Wie werde ich wahrgenommen?** (Ziel) | Die, die nachfragt. Die mit der KI, die widerspricht. Die den Code im Business-Sparring geknackt hat und ihn für alle öffnet, die sich kein 15.000-€-Coaching leisten wollen oder können. |
 | **Wofür will ich bekannt sein?** | „Marina = die richtige Frage.“ · „Bei ihr verschwendest du keine Zeit und kein Geld mehr.“ · „Die hat MAR gebaut, das Schweizer Taschenmesser fürs Business-Sparring.“ · Langfristig: „Selbst Geschäftsführer nutzen ihre KI.“ |
