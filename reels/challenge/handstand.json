@@ -1,20 +1,79 @@
 {
- "title": "#19 · 7 Jahre für diesen Handstand (Voice-over, Kopf unten rechts)",
+ "title": "#19 · 7 Jahre für diesen Handstand (Voice-over, Marina freigestellt unten rechts)",
  "vo": "raw/challenge/IMG_7399.MOV",
  "words": "raw/challenge/IMG_7399_words.json",
- "drop": [3.9, 4.06, 14.92, 15.46, 15.7, 37.6, 37.82, 38.28, 38.8, 39.08, 39.3],
- "fix": {"Parallels": "Parallettes", "Disziplin": "Disziplin,"},
- "gap": 0.22, "pad": [0.04, 0.08],
- "crop": [0, 380, 560],
- "hook": ["7 JAHRE FÜR", "DIESEN HANDSTAND"],
+ "drop": [
+  3.9,
+  4.06,
+  14.92,
+  15.46,
+  15.7,
+  37.6,
+  37.82,
+  38.28,
+  38.8,
+  39.08,
+  39.3
+ ],
+ "fix": {
+  "Parallels": "Parallettes",
+  "Disziplin": "Disziplin,"
+ },
+ "gap": 0.22,
+ "pad": [
+  0.04,
+  0.08
+ ],
+ "hook": {
+  "small": "2019 → 2026",
+  "big": [
+   "7 Jahre für",
+   "diesen Handstand."
+  ],
+  "max_size": 110,
+  "y": 250
+ },
  "hook_until": 3.4,
  "broll": [
-  ["raw/challenge/IMG_7227.MOV", 16.0, 19.5],
-  ["raw/challenge/IMG_0956.MOV", 0.0, 6.5],
-  ["raw/challenge/IMG_7109.MOV", 1.0, 6.0],
-  ["raw/challenge/IMG_7109.MOV", 8.0, 12.5],
-  ["raw/challenge/IMG_0956.MOV", 6.5, 11.0],
-  ["raw/challenge/IMG_7227.MOV", 9.0, 15.5],
-  ["raw/challenge/IMG_7227.MOV", 19.5, 29.5]
+  [
+   "raw/challenge/IMG_7227.MOV",
+   16.0,
+   19.5
+  ],
+  [
+   "raw/challenge/IMG_0956.MOV",
+   0.0,
+   6.5
+  ],
+  [
+   "raw/challenge/IMG_7109.MOV",
+   1.0,
+   6.0
+  ],
+  [
+   "raw/challenge/IMG_7109.MOV",
+   8.0,
+   12.5
+  ],
+  [
+   "raw/challenge/IMG_0956.MOV",
+   6.5,
+   11.0
+  ],
+  [
+   "raw/challenge/IMG_7227.MOV",
+   9.0,
+   15.5
+  ],
+  [
+   "raw/challenge/IMG_7227.MOV",
+   19.5,
+   29.5
+  ]
+ ],
+ "body": [
+  300,
+  0.86,
+  470
  ]
 }

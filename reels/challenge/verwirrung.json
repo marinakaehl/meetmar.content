@@ -17,58 +17,32 @@
    "from": 1.07,
    "to": 7.5,
    "hook": true,
-   "tight_start": true,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "tight_start": true
   },
   {
    "src": "S",
    "from": 7.57,
-   "to": 15.2,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "to": 22.8
   },
   {
    "src": "S",
-   "from": 15.16,
-   "to": 22.9,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "from": 22.8,
+   "to": 24.45
   },
   {
    "src": "S",
-   "from": 22.84,
-   "to": 24.45,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
-  },
-  {
-   "src": "S",
-   "from": 53.05,
-   "to": 59.8,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "from": 52.75,
+   "to": 59.85
   },
   {
    "src": "S",
    "from": 61.85,
-   "to": 65.9,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "to": 65.95
   },
   {
    "src": "S",
    "from": 66.55,
-   "to": 70.05,
-   "fix": {
-    "reinsteckst,": "reinsteckst,"
-   }
+   "to": 70.05
   }
  ],
  "headline": [
@@ -94,11 +68,11 @@
    "type": "cta",
    "text": "KOMMENTIERE „MAR“ → FOUNDING 20",
    "at": {
-    "seg": 6,
+    "seg": 5,
     "word": "Lass"
    },
    "until": {
-    "seg": 6,
+    "seg": 5,
     "end": true
    },
    "sub": "KOSTENLOS IN DER BETA"
@@ -107,6 +81,5 @@
  "endframe": {
   "seconds": 1.0,
   "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
- },
- "real_bg": true
+ }
 }

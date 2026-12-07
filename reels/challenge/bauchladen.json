@@ -16,33 +16,32 @@
    "src": "S",
    "from": 2.17,
    "to": 5.25,
-   "hook": true,
-   "tight_start": true
+   "hook": true
   },
   {
    "src": "S",
-   "from": 5.28,
+   "from": 5.26,
    "to": 11.5
   },
   {
    "src": "S",
-   "from": 11.58,
-   "to": 14.7
+   "from": 11.55,
+   "to": 14.64
   },
   {
    "src": "S",
-   "from": 15.08,
-   "to": 22.15,
+   "from": 15.05,
+   "to": 22.2,
    "cap_first": true
   },
   {
    "src": "S",
    "from": 22.3,
-   "to": 30.75
+   "to": 30.66
   },
   {
    "src": "S",
-   "from": 30.68,
+   "from": 30.67,
    "to": 35.2
   },
   {
@@ -87,6 +86,5 @@
  "endframe": {
   "seconds": 1.0,
   "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
- },
- "real_bg": true
+ }
 }

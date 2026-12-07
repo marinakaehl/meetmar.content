@@ -15,9 +15,8 @@
   {
    "src": "S",
    "from": 0.93,
-   "to": 3.62,
+   "to": 5.95,
    "hook": true,
-   "tight_start": true,
    "cap_first": true,
    "fix": {
     "Mar": "MAR",
@@ -28,8 +27,9 @@
   },
   {
    "src": "S",
-   "from": 6.08,
+   "from": 8.05,
    "to": 13.34,
+   "cap_first": true,
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
@@ -41,17 +41,6 @@
    "src": "S",
    "from": 13.7,
    "to": 21.04,
-   "fix": {
-    "Mar": "MAR",
-    "pfeile": "feile",
-    "KI,": "KI.",
-    "Überblick,": "Überblick."
-   }
-  },
-  {
-   "src": "S",
-   "from": 23.86,
-   "to": 25.62,
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
@@ -138,11 +127,11 @@
    "type": "cta",
    "text": "KOMMENTIERE „MAR“ → FOUNDING 20",
    "at": {
-    "seg": 8,
+    "seg": 7,
     "word": "Hop"
    },
    "until": {
-    "seg": 8,
+    "seg": 7,
     "end": true
    },
    "sub": "KOSTENLOSER ZUGANG"
@@ -151,6 +140,5 @@
  "endframe": {
   "seconds": 1.0,
   "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
- },
- "real_bg": true
+ }
 }
