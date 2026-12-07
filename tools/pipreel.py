@@ -131,6 +131,11 @@ def main():
         lst.write(f"file 'b{j}.mp4'\n")
     lst.close()
     # 3) Zusammensetzen
+    # Vorverstärkung: leise Aufnahmen (z. B. Mikro weit weg) erst auf ca. -6 dB Spitze heben, sonst schafft loudnorm es nicht
+    vd = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{work}/head.mov", "-af", "volumedetect", "-f", "null", "-"],
+                        capture_output=True, text=True).stderr
+    peak = float(vd.split("max_volume:")[1].split("dB")[0]); gain = max(0.0, -6.0 - peak)
+    print(f"Ton: Spitze {peak:.1f} dB, Vorverstärkung +{gain:.1f} dB")
     # weicher Schatten hinter der Figur, damit sie sich vom B-Roll löst
     fc = ["[1:v]format=rgba[hc]", "[2:v]format=gray,split[mk][mk2]", "[hc][mk]alphamerge[body]",
           "[mk2]boxblur=18:2,lutyuv=y=val*0.55[sh]",
@@ -139,7 +144,7 @@ def main():
           f"[b1][body]overlay={bx}:{by}:shortest=1[b2]",
           f"[b2][3:v]overlay=0:0:enable='lt(t,{hook_until})'[b3]",
           f"[b3]subtitles={work}/cap.ass:fontsdir={FONTS},format=yuv420p[v]",
-          "[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"]
+          f"[1:a]volume={gain:.1f}dB,highpass=f=80,afftdn=nf=-30,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"]
     ff(["-f", "concat", "-safe", "0", "-i", f"{work}/broll.txt", "-i", f"{work}/head.mov",
         "-i", f"{work}/mask.mp4", "-loop", "1", "-i", f"{work}/hook.png",
         "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
