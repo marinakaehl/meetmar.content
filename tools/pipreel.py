@@ -94,10 +94,30 @@ def main():
     enc = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p"]
     vo = os.path.join(ROOT, sp["vo"]); y0, sc, bx = sp.get("body", [300, 0.86, 470])
     bw, bh = int(SRC_W * sc) // 2 * 2, int((SRC_H - y0) * sc) // 2 * 2; by = H - bh
+    # 0) Ton der ganzen Quelle säubern: leise Aufnahmen vorverstärken, Rauschprofil aus echten Sprechpausen
+    #    (Wortlücken > 0.5 s) lernen (noisereduce), dann RNNoise. Erst danach wird geschnitten.
+    import soundfile as sf, noisereduce as nr
+    vd = subprocess.run(["ffmpeg", "-hide_banner", "-i", vo, "-vn", "-af", "volumedetect", "-f", "null", "-"],
+                        capture_output=True, text=True).stderr
+    peak = float(vd.split("max_volume:")[1].split("dB")[0]); gain = max(0.0, -6.0 - peak)
+    print(f"Ton: Spitze {peak:.1f} dB, Vorverstärkung +{gain:.1f} dB")
+    clean = f"{work}/vo_clean.wav"
+    if not os.path.exists(clean):
+        ff(["-i", vo, "-vn", "-af", f"volume={gain:.1f}dB,highpass=f=80", "-ac", "1", "-ar", "48000", "-c:a", "pcm_f32le", f"{work}/vo_boost.wav"])
+        yv, sr = sf.read(f"{work}/vo_boost.wav"); allw = json.load(open(os.path.join(ROOT, sp["words"])))
+        gaps = [(a[1] + 0.08, b[0] - 0.08) for a, b in zip(allw, allw[1:]) if b[0] - a[1] > 0.5]
+        noise = np.concatenate([yv[int(a * sr):int(b * sr)] for a, b in gaps]) if gaps else yv[:sr // 2]
+        fl = 1200; frm = noise[:len(noise) // fl * fl].reshape(-1, fl); en = (frm ** 2).mean(1)
+        noise = frm[en <= np.quantile(en, 0.5)].ravel()  # Atmer/Wortenden in den Lücken ignorieren
+        yc = nr.reduce_noise(y=yv, sr=sr, y_noise=noise, stationary=True, prop_decrease=0.9, n_std_thresh_stationary=1.5)
+        sf.write(f"{work}/vo_nr.wav", yc.astype(np.float32), sr, subtype="FLOAT")
+        rn = os.path.join(ROOT, "tools", "models", "sh.rnnn")
+        ff(["-i", f"{work}/vo_nr.wav", "-af", f"arnndn=m={rn}:mix=0.8,highshelf=f=7000:g=-3", "-c:a", "pcm_f32le", clean])
     # 1) Kopf + Ton: Stücke einzeln schneiden, dann zusammensetzen
     lst = open(f"{work}/head.txt", "w")
     for i, (a, b) in enumerate(rg):
-        ff(["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", vo, "-vf", f"{HDR},crop={SRC_W}:{SRC_H - y0}:0:{y0},scale={bw}:{bh},fps=30,eq=contrast=1.03:saturation=1.03",
+        ff(["-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", vo, "-ss", f"{a:.3f}", "-t", f"{b - a:.3f}", "-i", clean,
+            "-map", "0:v", "-map", "1:a", "-vf", f"{HDR},crop={SRC_W}:{SRC_H - y0}:0:{y0},scale={bw}:{bh},fps=30,eq=contrast=1.03:saturation=1.03",
             "-af", "aresample=48000"] + enc + ["-c:a", "pcm_s16le", f"{work}/h{i}.mov"])
         lst.write(f"file 'h{i}.mov'\n")
     lst.close()
@@ -131,11 +151,13 @@ def main():
         lst.write(f"file 'b{j}.mp4'\n")
     lst.close()
     # 3) Zusammensetzen
-    # Vorverstärkung: leise Aufnahmen (z. B. Mikro weit weg) erst auf ca. -6 dB Spitze heben, sonst schafft loudnorm es nicht
-    vd = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{work}/head.mov", "-af", "volumedetect", "-f", "null", "-"],
+    # Lautheit: feste Verstärkung auf -14 LUFS + Limiter (kein dynamisches loudnorm, das hebt Rauschen in leisen Stellen)
+    ff(["-i", f"{work}/head.mov", "-vn", "-ac", "1", "-ar", "48000", "-c:a", "pcm_f32le", f"{work}/vo_cut.wav"])
+    eb = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{work}/vo_cut.wav", "-af", "ebur128", "-f", "null", "-"],
                         capture_output=True, text=True).stderr
-    peak = float(vd.split("max_volume:")[1].split("dB")[0]); gain = max(0.0, -6.0 - peak)
-    print(f"Ton: Spitze {peak:.1f} dB, Vorverstärkung +{gain:.1f} dB")
+    li = float(eb.split("Summary:")[1].split("I:")[1].split("LUFS")[0])
+    ff(["-i", f"{work}/vo_cut.wav", "-af", f"volume={-14 - li:.2f}dB,alimiter=limit=0.84:level=false,aresample=48000",
+        "-c:a", "pcm_s16le", f"{work}/voice.wav"])
     # weicher Schatten hinter der Figur, damit sie sich vom B-Roll löst
     fc = ["[1:v]format=rgba[hc]", "[2:v]format=gray,split[mk][mk2]", "[hc][mk]alphamerge[body]",
           "[mk2]boxblur=18:2,lutyuv=y=val*0.55[sh]",
@@ -144,9 +166,9 @@ def main():
           f"[b1][body]overlay={bx}:{by}:shortest=1[b2]",
           f"[b2][3:v]overlay=0:0:enable='lt(t,{hook_until})'[b3]",
           f"[b3]subtitles={work}/cap.ass:fontsdir={FONTS},format=yuv420p[v]",
-          f"[1:a]volume={gain:.1f}dB,highpass=f=80,afftdn=nf=-30,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"]
+          "[4:a]anull[a]"]
     ff(["-f", "concat", "-safe", "0", "-i", f"{work}/broll.txt", "-i", f"{work}/head.mov",
-        "-i", f"{work}/mask.mp4", "-loop", "1", "-i", f"{work}/hook.png",
+        "-i", f"{work}/mask.mp4", "-loop", "1", "-i", f"{work}/hook.png", "-i", f"{work}/voice.wav",
         "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
         "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
