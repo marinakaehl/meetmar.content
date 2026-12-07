@@ -28,17 +28,6 @@
   },
   {
    "src": "S",
-   "from": 3.74,
-   "to": 5.98,
-   "fix": {
-    "Mar": "MAR",
-    "pfeile": "feile",
-    "KI,": "KI.",
-    "Überblick,": "Überblick."
-   }
-  },
-  {
-   "src": "S",
    "from": 6.08,
    "to": 13.34,
    "fix": {
@@ -149,11 +138,11 @@
    "type": "cta",
    "text": "KOMMENTIERE „MAR“ → FOUNDING 20",
    "at": {
-    "seg": 9,
+    "seg": 8,
     "word": "Hop"
    },
    "until": {
-    "seg": 9,
+    "seg": 8,
     "end": true
    },
    "sub": "KOSTENLOSER ZUGANG"

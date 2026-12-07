@@ -42,18 +42,8 @@
   },
   {
    "src": "S",
-   "from": 41.8,
-   "to": 46.05
-  },
-  {
-   "src": "S",
    "from": 48.3,
    "to": 51.1
-  },
-  {
-   "src": "S",
-   "from": 51.2,
-   "to": 52.25
   },
   {
    "src": "S",
@@ -89,11 +79,11 @@
    "type": "cta",
    "text": "SPEICHER DIR DAS",
    "at": {
-    "seg": 9,
+    "seg": 7,
     "word": "wenn"
    },
    "until": {
-    "seg": 9,
+    "seg": 7,
     "end": true
    },
    "sub": "FÜR DEN TAG, AN DEM DU FOLLOWER ZÄHLST"
