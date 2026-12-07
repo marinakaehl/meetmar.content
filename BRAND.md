@@ -190,3 +190,4 @@ Quelle: Marinas Impulse vom 06.12.2026. Alles hier ist Material für Reels, Stor
 | 06.12.2026 | Training „1K Followers in 30 Days“ übernommen → CHALLENGE-30-TAGE.md: 5 Reels/Woche (Talking Head, Minimal-Schnitt), 3 Karussells, 1 Story/Tag, 15 Min. Interaktion, Start 07.12. |
 | 06.12.2026 | Feedback: Challenge-Ideen „viel zu flach“ → Klartext-Version: jeder Hook muss wehtun oder widersprechen, ausformulierte Skripte. Belohnungen: 250 = Chiropraktiker, 1.000 = OACE-Outfit |
 | 06.12.2026 | Lebens-Impulse eingetragen (Teil 6 Story-Bank). Fakten korrigiert: Start 2021, 2 Söhne, sechsstellig in 1 Jahr, 600+ Kundinnen, > 36.000 € investiert, MAR in 4 Tagen gebaut. Challenge-Skripte damit überarbeitet (#3, #9, #13, #16–19, Reserve #21–22) |
+| 07.12.2026 | Alle Challenge-Pieces (22 Reels, 12 Karussells, Stories) neu nach AGIL (A/G/I/L ausgewiesen) und in Marinas Ton |
