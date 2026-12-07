@@ -22,7 +22,10 @@
   {
    "src": "S",
    "from": 9.9,
-   "to": 13.25
+   "to": 11.5,
+   "fix": {
+    "schaffen": "schaffen."
+   }
   },
   {
    "src": "S",
@@ -32,7 +35,7 @@
   {
    "src": "S",
    "from": 33.25,
-   "to": 41.6
+   "to": 39.29
   },
   {
    "src": "S",
@@ -42,11 +45,16 @@
   {
    "src": "S",
    "from": 57.45,
-   "to": 66.48,
-   "cap_first": true,
+   "to": 63.37,
    "fix": {
-    "verkauft": "verkauft."
+    "nichts.": "nichts,",
+    "machen": "machen."
    }
+  },
+  {
+   "src": "S",
+   "from": 92.25,
+   "to": 99.21
   }
  ],
  "headline": [
@@ -72,11 +80,11 @@
    "type": "cta",
    "text": "SPEICHER DIR DAS",
    "at": {
-    "seg": 5,
-    "word": "wenn"
+    "seg": 6,
+    "word": "Speicher"
    },
    "until": {
-    "seg": 5,
+    "seg": 6,
     "end": true
    },
    "sub": "FÜR DEN TAG, AN DEM DU FOLLOWER ZÄHLST"

@@ -5,13 +5,11 @@ Regeln: erste Zeile < 80 Zeichen, wiederholt nicht das Reel, Meinung + Übung.
 ---
 
 ## #19 · Handstand (`out/challenge/handstand.mp4`)
-**Ich dachte jahrelang, mir fehlt Disziplin. Falsch gedacht.**
+**7 Jahre kaum Fortschritt. Dann 5 Monate, und plötzlich geht alles.**
 
-Sieben Jahre Handstand haben mir mehr übers Business beigebracht als so manches Coaching.
+Meine Meinung: Durchhalten ist nur dann eine Tugend, wenn die Richtung stimmt. Viele von uns beißen sich an derselben Methode fest, an derselben Mentorin, an derselben Plattform, und nennen das dann Disziplin.
 
-Meine Meinung: Wenn du seit Monaten an derselben Stelle hängst, liegt es selten an dir. Es liegt am Werkzeug, an der Methode oder an der Frage, die du dir stellst.
-
-Übung für heute: Schreib dir eine Sache auf, die du schon ewig „auf dem Boden übst“. Und dann frag dich: Was wäre meine Parallette dafür?
+Übung: Nimm die eine Baustelle, an der du seit über einem halben Jahr hängst. Schreib drei Werkzeuge auf, die du dafür noch nie ausprobiert hast. Teste eins davon diese Woche. Nur eins.
 
 PS: Ich bin gerade in meiner 30-Tage-Challenge. Ziel: 1.000 Follower. Bei 250 geht's zum Chiropraktiker 😅 Folg mir, wenn du zuschauen willst.
 
@@ -51,9 +49,9 @@ Kommentiere MAR, wenn du den Copilot testen willst.
 ---
 
 ## #7 · Sechsstellig ohne virales Reel (`out/challenge/sechsstellig.mp4`)
-**Wir hatten weniger Reichweite, als du jetzt vermutlich denkst.**
+**Deine Follower-Zahl ist nicht dein Problem. Dein Preis-Mut vielleicht schon.**
 
-So viele Frauen warten auf 10.000 Follower, bevor sie sich trauen, hochpreisig zu verkaufen. Umgekehrt wird ein Schuh draus: Erst kommt der Sprung im Kopf, dann die Zahlen.
+So viele Frauen warten auf 10.000 Follower, als wäre das die Erlaubnis, hochpreisig zu verkaufen. Meine Meinung: Diese Erlaubnis gibt dir niemand von außen. Weder der Algorithmus noch deine Mentorin.
 
 Übung: Schreib deinen Preis auf. Sag ihn dreimal laut, ohne dich zu entschuldigen, ohne „nur“ und ohne „eigentlich“. Wenn sich das komisch anfühlt: Genau da sitzt dein Sprung.
 

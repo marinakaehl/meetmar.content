@@ -14,61 +14,72 @@
  "segments": [
   {
    "src": "S",
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   },
    "from": 0.93,
    "to": 5.95,
    "hook": true,
-   "cap_first": true,
+   "cap_first": true
+  },
+  {
+   "src": "S",
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
     "KI,": "KI.",
     "Überblick,": "Überblick."
-   }
-  },
-  {
-   "src": "S",
+   },
    "from": 8.05,
    "to": 13.34,
-   "cap_first": true,
+   "cap_first": true
+  },
+  {
+   "src": "S",
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
     "KI,": "KI.",
     "Überblick,": "Überblick."
-   }
-  },
-  {
-   "src": "S",
+   },
    "from": 13.7,
-   "to": 21.04,
+   "to": 21.04
+  },
+  {
+   "src": "S",
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
     "KI,": "KI.",
     "Überblick,": "Überblick."
-   }
+   },
+   "from": 23.8,
+   "to": 27.01
   },
   {
    "src": "S",
-   "from": 27.0,
-   "to": 29.2,
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
     "KI,": "KI.",
     "Überblick,": "Überblick."
-   }
+   },
+   "from": 27.02,
+   "to": 29.2
   },
   {
    "src": "S",
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   },
    "from": 29.28,
-   "to": 35.8,
-   "fix": {
-    "Mar": "MAR",
-    "pfeile": "feile",
-    "KI,": "KI.",
-    "Überblick,": "Überblick."
-   }
+   "to": 35.8
   },
   {
    "src": "S",
@@ -83,25 +94,14 @@
   },
   {
    "src": "S",
-   "from": 51.96,
-   "to": 58.3,
    "fix": {
     "Mar": "MAR",
     "pfeile": "feile",
     "KI,": "KI.",
     "Überblick,": "Überblick."
-   }
-  },
-  {
-   "src": "S",
+   },
    "from": 69.5,
-   "to": 70.25,
-   "fix": {
-    "Mar": "MAR",
-    "pfeile": "feile",
-    "KI,": "KI.",
-    "Überblick,": "Überblick."
-   }
+   "to": 70.25
   }
  ],
  "headline": [
