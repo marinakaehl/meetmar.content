@@ -1,0 +1,167 @@
+{
+ "title": "#13 · 4 Tage gebaut, 2 Monate gefeilt",
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "sources": {
+  "S": "raw/challenge/IMG_7394.MOV"
+ },
+ "transcripts": {
+  "S": "raw/challenge/IMG_7394_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 0.93,
+   "to": 3.62,
+   "hook": true,
+   "tight_start": true,
+   "cap_first": true,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 3.74,
+   "to": 5.98,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 6.08,
+   "to": 13.34,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 13.7,
+   "to": 21.04,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 23.86,
+   "to": 25.62,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 27.0,
+   "to": 29.2,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 29.28,
+   "to": 35.8,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 35.94,
+   "to": 39.64,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 51.96,
+   "to": 58.3,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  },
+  {
+   "src": "S",
+   "from": 69.5,
+   "to": 70.25,
+   "fix": {
+    "Mar": "MAR",
+    "pfeile": "feile",
+    "KI,": "KI.",
+    "Überblick,": "Überblick."
+   }
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "4 Tage gebaut.",
+    "2 Monate gefeilt."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "wusste"
+   },
+   "y": 265
+  }
+ ],
+ "moments": [],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "KOMMENTIERE „MAR“ → FOUNDING 20",
+   "at": {
+    "seg": 9,
+    "word": "Hop"
+   },
+   "until": {
+    "seg": 9,
+    "end": true
+   },
+   "sub": "KOSTENLOSER ZUGANG"
+  }
+ ],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "real_bg": true
+}

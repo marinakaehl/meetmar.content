@@ -1,0 +1,92 @@
+{
+ "title": "#9 · Der größte Bauchladen",
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "sources": {
+  "S": "raw/challenge/IMG_7398.MOV"
+ },
+ "transcripts": {
+  "S": "raw/challenge/IMG_7398_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 2.17,
+   "to": 5.25,
+   "hook": true,
+   "tight_start": true
+  },
+  {
+   "src": "S",
+   "from": 5.28,
+   "to": 11.5
+  },
+  {
+   "src": "S",
+   "from": 11.58,
+   "to": 14.7
+  },
+  {
+   "src": "S",
+   "from": 15.08,
+   "to": 22.15,
+   "cap_first": true
+  },
+  {
+   "src": "S",
+   "from": 22.3,
+   "to": 30.75
+  },
+  {
+   "src": "S",
+   "from": 30.68,
+   "to": 35.2
+  },
+  {
+   "src": "S",
+   "from": 69.05,
+   "to": 73.8
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "Ich hatte den größten",
+    "Bauchladen von allen."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "Ich"
+   },
+   "y": 265
+  }
+ ],
+ "moments": [],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "WIE VIELE ANGEBOTE HAST DU?",
+   "at": {
+    "seg": 6,
+    "word": "Schreib"
+   },
+   "until": {
+    "seg": 6,
+    "end": true
+   },
+   "sub": "NUR DIE ZAHL IN DIE KOMMENTARE"
+  }
+ ],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "real_bg": true
+}

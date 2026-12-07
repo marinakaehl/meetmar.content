@@ -1,0 +1,107 @@
+{
+ "title": "#7 · Sechsstellig ohne virales Reel",
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "sources": {
+  "S": "raw/challenge/IMG_7397.MOV"
+ },
+ "transcripts": {
+  "S": "raw/challenge/IMG_7397_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 0.28,
+   "to": 9.35,
+   "hook": true,
+   "tight_start": true,
+   "cap_first": true
+  },
+  {
+   "src": "S",
+   "from": 9.9,
+   "to": 13.25
+  },
+  {
+   "src": "S",
+   "from": 21.5,
+   "to": 25.95
+  },
+  {
+   "src": "S",
+   "from": 25.92,
+   "to": 26.2
+  },
+  {
+   "src": "S",
+   "from": 33.3,
+   "to": 41.55
+  },
+  {
+   "src": "S",
+   "from": 41.8,
+   "to": 46.05
+  },
+  {
+   "src": "S",
+   "from": 48.3,
+   "to": 51.1
+  },
+  {
+   "src": "S",
+   "from": 51.2,
+   "to": 52.25
+  },
+  {
+   "src": "S",
+   "from": 54.75,
+   "to": 57.3
+  },
+  {
+   "src": "S",
+   "from": 59.45,
+   "to": 66.55
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "Sechsstellig. 0 virale Reels.",
+    "0 Ads."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "wir"
+   },
+   "y": 265
+  }
+ ],
+ "moments": [],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "SPEICHER DIR DAS",
+   "at": {
+    "seg": 9,
+    "word": "wenn"
+   },
+   "until": {
+    "seg": 9,
+    "end": true
+   },
+   "sub": "FÜR DEN TAG, AN DEM DU FOLLOWER ZÄHLST"
+  }
+ ],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "real_bg": true
+}
