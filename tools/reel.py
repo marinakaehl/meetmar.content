@@ -773,6 +773,14 @@ def series_bar(day, total=30):
     hz.alpha_composite(im)
     return np.asarray(hz, np.float32)
 
+# Stimmen-Ketten: "standard" = Ansteckmikro, "headset" = Kopfhörer-/AirPods-Mikro (dumpf + dröhnig -> Klarheit hoch, Dröhnen runter)
+VOICE_FILTERS = {
+    "standard": "highpass=f=80,afftdn=nf=-28,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3",
+    "headset": "highpass=f=90,afftdn=nr=12:nf=-45:tn=1,equalizer=f=200:t=q:w=1.0:g=-6,equalizer=f=450:t=q:w=1.2:g=-2,"
+               "equalizer=f=2500:t=q:w=1.0:g=4,equalizer=f=4500:t=q:w=1.0:g=5,highshelf=f=8000:g=2,deesser=i=0.4,"
+               "acompressor=threshold=-22dB:ratio=3:attack=6:release=120:makeup=3",
+}
+
 # ---------------------------------------------------------------- matting
 class Matte:
     def __init__(self):
@@ -889,7 +897,7 @@ def main():
             wf.writeframes((x.clip(-1, 1) * 32767).astype(np.int16).tobytes())
     wav(f"{work}/voice_raw.wav", voice)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{work}/voice_raw.wav", "-af",
-                    "highpass=f=80,afftdn=nf=-28,acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=3",
+                    VOICE_FILTERS[edl.get("voice", "standard")],
                     f"{work}/voice.wav"], check=True)
     voice = load_audio(f"{work}/voice.wav", SR)
     cards = Cards(edl.get("cards", []), words, segb)
