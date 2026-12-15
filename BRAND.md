@@ -191,3 +191,4 @@ Quelle: Marinas Impulse vom 06.12.2026. Alles hier ist Material für Reels, Stor
 | 06.12.2026 | Feedback: Challenge-Ideen „viel zu flach“ → Klartext-Version: jeder Hook muss wehtun oder widersprechen, ausformulierte Skripte. Belohnungen: 250 = Chiropraktiker, 1.000 = OACE-Outfit |
 | 06.12.2026 | Lebens-Impulse eingetragen (Teil 6 Story-Bank). Fakten korrigiert: Start 2021, 2 Söhne, sechsstellig in 1 Jahr, 600+ Kundinnen, > 36.000 € investiert, MAR in 4 Tagen gebaut. Challenge-Skripte damit überarbeitet (#3, #9, #13, #16–19, Reserve #21–22) |
 | 07.12.2026 | Alle Challenge-Pieces (22 Reels, 12 Karussells, Stories) neu nach AGIL (A/G/I/L ausgewiesen) und in Marinas Ton |
+| 15.12.2026 | Neues Format „ehrlich statt Expertin“: Selfie-Rants im echten Raum, kaum Info, viel Haltung (KI sagt zu allem Ja, KI-Plakate/Einheitsbrei, Fulfillment). Für diese Reels kein Studio-Hintergrund, Schnitt nur kürzen, nicht glätten → reels/tag8/ |

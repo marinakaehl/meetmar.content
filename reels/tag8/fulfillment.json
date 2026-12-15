@@ -1,0 +1,105 @@
+{
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "moments": [],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "title": "Tag 8 · Kunden finden ist nicht dein Problem",
+ "real_bg": true,
+ "sources": {
+  "S": "raw/tag8/IMG_7471.MOV"
+ },
+ "transcripts": {
+  "S": "raw/tag8/IMG_7471_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 0.0,
+   "to": 11.85,
+   "hook": true,
+   "tight_start": true,
+   "fix": {
+    "Ma": "MAR",
+    "ChatGBT": "ChatGPT"
+   }
+  },
+  {
+   "src": "S",
+   "from": 12.1,
+   "to": 15.35,
+   "fix": {
+    "Ma": "MAR",
+    "ChatGBT": "ChatGPT",
+    "interessant.": "interessant,"
+   }
+  },
+  {
+   "src": "S",
+   "from": 37.4,
+   "to": 50.97,
+   "fix": {
+    "Ma": "MAR",
+    "ChatGBT": "ChatGPT",
+    "vergessen": "vergessen."
+   }
+  },
+  {
+   "src": "S",
+   "from": 52.75,
+   "to": 60.05,
+   "fix": {
+    "Ma": "MAR",
+    "ChatGBT": "ChatGPT",
+    "pushen,": "pushen?"
+   }
+  },
+  {
+   "src": "S",
+   "from": 103.85,
+   "to": 106.7,
+   "cap_first": true,
+   "fix": {
+    "Ma": "MAR",
+    "ChatGBT": "ChatGPT"
+   }
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "Kunden finden ist",
+    "nicht dein Problem."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "Das"
+   },
+   "y": 265
+  }
+ ],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "KOMMENTIERE „MAR“",
+   "sub": "UND ICH ZEIG DIR, WIE",
+   "at": {
+    "seg": 4,
+    "word": "bei"
+   },
+   "until": {
+    "seg": 4,
+    "end": true
+   }
+  }
+ ]
+}

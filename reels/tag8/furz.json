@@ -1,0 +1,76 @@
+{
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "moments": [],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "title": "Tag 8 · Deine KI sagt zu jedem Furz Ja",
+ "real_bg": true,
+ "sources": {
+  "S": "raw/tag8/IMG_7467.MOV"
+ },
+ "transcripts": {
+  "S": "raw/tag8/IMG_7467_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 4.6,
+   "to": 22.53,
+   "hook": true,
+   "tight_start": true
+  },
+  {
+   "src": "S",
+   "from": 22.53,
+   "to": 25.95
+  },
+  {
+   "src": "S",
+   "from": 26.0,
+   "to": 37.7
+  },
+  {
+   "src": "S",
+   "from": 39.2,
+   "to": 42.65
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "Deine KI sagt zu",
+    "jedem Furz Ja."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "Wie"
+   },
+   "y": 265
+  }
+ ],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "KOMMENTIERE „MAR“",
+   "sub": "FÜR EINE KI, DIE AUCH MAL NEIN SAGT",
+   "at": {
+    "seg": 3,
+    "word": "Wir"
+   },
+   "until": {
+    "seg": 3,
+    "end": true
+   }
+  }
+ ]
+}

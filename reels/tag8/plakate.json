@@ -1,0 +1,82 @@
+{
+ "crop_bottom": 1280,
+ "keep_pause": 0.3,
+ "background_image": "design/backgrounds/studio_sonne.png",
+ "person_scale": 1.0,
+ "open_zoom": 1.0,
+ "moments": [],
+ "endframe": {
+  "seconds": 1.0,
+  "sub": "30-TAGE-CHALLENGE · ZIEL 1.000"
+ },
+ "title": "Tag 8 · Die KI-Plakate kotzen mich an",
+ "real_bg": true,
+ "sources": {
+  "S": "raw/tag8/IMG_7470.MOV"
+ },
+ "transcripts": {
+  "S": "raw/tag8/IMG_7470_words.json"
+ },
+ "segments": [
+  {
+   "src": "S",
+   "from": 0.0,
+   "to": 8.25,
+   "hook": true,
+   "tight_start": true
+  },
+  {
+   "src": "S",
+   "from": 16.38,
+   "to": 26.09
+  },
+  {
+   "src": "S",
+   "from": 26.095,
+   "to": 38.3
+  },
+  {
+   "src": "S",
+   "from": 40.0,
+   "to": 42.27,
+   "cap_first": true
+  },
+  {
+   "src": "S",
+   "from": 42.275,
+   "to": 44.13
+  }
+ ],
+ "headline": [
+  {
+   "instant": true,
+   "front": true,
+   "small": "",
+   "big": [
+    "Die KI-Plakate",
+    "kotzen mich an."
+   ],
+   "max_size": 84,
+   "at": {
+    "seg": 0,
+    "word": "Die"
+   },
+   "y": 265
+  }
+ ],
+ "cards": [
+  {
+   "type": "cta",
+   "text": "SIEHST DU DIE PERSON NOCH?",
+   "sub": "SCHREIB'S MIR IN DIE KOMMENTARE",
+   "at": {
+    "seg": 3,
+    "word": "you"
+   },
+   "until": {
+    "seg": 4,
+    "end": true
+   }
+  }
+ ]
+}
